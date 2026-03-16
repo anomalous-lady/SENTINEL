@@ -1,0 +1,32 @@
+# Web framework
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+websockets==12.0
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Config / validation
+pydantic==2.7.1
+pydantic-settings==2.3.0
+python-dotenv==1.0.1
+
+# Database
+sqlalchemy==2.0.30
+psycopg2-binary==2.9.9
+
+# Task queue
+celery==5.4.0
+redis==5.0.4
+
+# AI — Google Gemini
+google-generativeai==0.7.2
+
+# HTTP
+httpx==0.27.0
+
+# Utilities
+loguru==0.7.2
+pytz==2024.1
